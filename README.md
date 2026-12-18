@@ -67,3 +67,7 @@ python3 analyse.py                    # overwrites results.json with your own ru
 
 - [Gemini Live Duplex 1 guide](https://ai.google.dev/gemini-api/docs/live-api/duplex): running tools continue when the user
   barges in, and there is no server-side event to cancel them.
+
+## License
+
+[MIT](LICENSE)
