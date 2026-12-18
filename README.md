@@ -24,9 +24,11 @@ booking tool checks that version right before it writes, and books nothing if it
 
 ## Hear one call
 
-[proof/call-233903-2.mp4](proof/call-233903-2.mp4) (44 seconds, with sound) shows one call without the guard next to what the
-booking system did. It is the call with the widest early "all set" of the 40. The transcript is in
-[proof/call-233903-2.md](proof/call-233903-2.md).
+https://github.com/user-attachments/assets/35df31b5-4f2c-410e-a732-5e68fd862330
+
+One call without the guard, next to what the booking system did (44 seconds, with sound). It is the call with the widest
+early "all set" of the 40. If the player doesn't load, use the [video file](proof/call-233903-2.mp4) or the
+[transcript](proof/call-233903-2.md).
 
 The caller is a synthetic voice and the booking tool is a fake. The audio was rebuilt from the two recorded streams, each
 placed at the second it was sent or played.
